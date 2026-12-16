@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Preserve the existing TanStack Start/Vite/React structure and file-based routes; the target runtime is built around it.
+- Keep website content and demo login in browser local/session storage; do not add a database or server delivery unless the owner changes the frontend-only requirement.

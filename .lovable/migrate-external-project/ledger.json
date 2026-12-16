@@ -1,0 +1,31 @@
+{
+  "source": "https://github.com/kumarianisha32399-maker/sakcuna-healthcare",
+  "source_type": "github",
+  "inspection": {
+    "file_count": 98,
+    "expanded_bytes": 482100,
+    "database_schema": "absent",
+    "record_export": "absent",
+    "environment_variables": [],
+    "external_integrations": [],
+    "public_endpoints": [],
+    "callbacks": [],
+    "webhooks": [],
+    "schedules": [],
+    "secrets": []
+  },
+  "capabilities": [
+    {"capability":"application code","source":"GitHub repository","outcome":"Continue the existing React/TanStack/Vite site in this project; preserve target framework versions and project metadata.","status":"in_progress","next_action":"Merge existing pages, content, assets, and admin screens; integrate routes and styling; verify."},
+    {"capability":"database schema","source":"No schema found","outcome":"Not applicable; the supplied brief requires frontend-only mock data and no database.","status":"accepted_not_applicable","next_action":"None unless the user changes the no-database requirement."},
+    {"capability":"application records","source":"No export found; source uses browser localStorage","outcome":"Use the existing demo defaults and local browser state as requested; no server records to import.","status":"accepted_not_applicable","next_action":"None unless the user provides an existing data export or changes the storage requirement."},
+    {"capability":"authentication identities","source":"Hard-coded local demo login in source","outcome":"Retain the requested displayed demo credentials and browser-session login; not production authentication.","status":"in_progress","next_action":"Wire login and protected admin routes, then verify fill, login, and logout flows."},
+    {"capability":"authorization","source":"Client-side admin gate in source","outcome":"Retain only for the frontend demo; it does not secure production data.","status":"in_progress","next_action":"Ensure admin route navigation behaves correctly and label demo limitations clearly."},
+    {"capability":"uploaded file bytes","source":"Repository contains Lovable asset pointer JSON files","outcome":"Preserve existing image pointers and confirm every image loads in the running app.","status":"pending","next_action":"Verify asset pointers and rendered images in browser."},
+    {"capability":"external providers","source":"No provider integrations detected","outcome":"None to migrate; enquiry form remains local and does not send email.","status":"accepted_not_applicable","next_action":"None."},
+    {"capability":"public endpoints and callbacks","source":"None detected","outcome":"None to migrate.","status":"accepted_not_applicable","next_action":"None."},
+    {"capability":"webhooks and schedules","source":"None detected","outcome":"None to migrate.","status":"accepted_not_applicable","next_action":"None."},
+    {"capability":"secrets","source":"No required variables detected","outcome":"No secrets required for the frontend demo.","status":"accepted_not_applicable","next_action":"None."},
+    {"capability":"cutover/deployment","source":"No deployed Vercel URL or credentials supplied","outcome":"Prepare the existing app for deployment without claiming a live deployment.","status":"pending","next_action":"Build and verify locally; live deployment checks wait for a deployed URL or Vercel access."},
+    {"capability":"verification","source":"Repository integration is incomplete","outcome":"Route, admin, enquiry, image, responsive, and production-build checks remain.","status":"pending","next_action":"Complete browser and production checks after integration."}
+  ]
+}
